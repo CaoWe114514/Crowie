@@ -1,0 +1,22 @@
+--cpu Cortex-M3
+"testforpcb\startup_stm32f103xb.o"
+"testforpcb\main.o"
+"testforpcb\gpio.o"
+"testforpcb\stm32f1xx_it.o"
+"testforpcb\stm32f1xx_hal_msp.o"
+"testforpcb\stm32f1xx_hal_gpio_ex.o"
+"testforpcb\stm32f1xx_hal.o"
+"testforpcb\stm32f1xx_hal_rcc.o"
+"testforpcb\stm32f1xx_hal_rcc_ex.o"
+"testforpcb\stm32f1xx_hal_gpio.o"
+"testforpcb\stm32f1xx_hal_dma.o"
+"testforpcb\stm32f1xx_hal_cortex.o"
+"testforpcb\stm32f1xx_hal_pwr.o"
+"testforpcb\stm32f1xx_hal_flash.o"
+"testforpcb\stm32f1xx_hal_flash_ex.o"
+"testforpcb\stm32f1xx_hal_exti.o"
+"testforpcb\system_stm32f1xx.o"
+--strict --scatter "TestForpcb\TestForpcb.sct"
+--summary_stderr --info summarysizes --map --load_addr_map_info --xref --callgraph --symbols
+--info sizes --info totals --info unused --info veneers
+--list "TestForpcb.map" -o TestForpcb\TestForpcb.axf

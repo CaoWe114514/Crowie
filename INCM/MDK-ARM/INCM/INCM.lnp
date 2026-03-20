@@ -1,0 +1,24 @@
+--cpu Cortex-M3
+"incm\startup_stm32f103xb.o"
+"incm\main.o"
+"incm\gpio.o"
+"incm\usart.o"
+"incm\stm32f1xx_it.o"
+"incm\stm32f1xx_hal_msp.o"
+"incm\stm32f1xx_hal_gpio_ex.o"
+"incm\stm32f1xx_hal_uart.o"
+"incm\stm32f1xx_hal.o"
+"incm\stm32f1xx_hal_rcc.o"
+"incm\stm32f1xx_hal_rcc_ex.o"
+"incm\stm32f1xx_hal_gpio.o"
+"incm\stm32f1xx_hal_dma.o"
+"incm\stm32f1xx_hal_cortex.o"
+"incm\stm32f1xx_hal_pwr.o"
+"incm\stm32f1xx_hal_flash.o"
+"incm\stm32f1xx_hal_flash_ex.o"
+"incm\stm32f1xx_hal_exti.o"
+"incm\system_stm32f1xx.o"
+--library_type=microlib --strict --scatter "INCM\INCM.sct"
+--summary_stderr --info summarysizes --map --load_addr_map_info --xref --callgraph --symbols
+--info sizes --info totals --info unused --info veneers
+--list "INCM.map" -o INCM\INCM.axf

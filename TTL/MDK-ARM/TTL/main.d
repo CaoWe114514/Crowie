@@ -1,0 +1,31 @@
+ttl\main.o: ../Core/Src/main.c
+ttl\main.o: ../Core/Inc/main.h
+ttl\main.o: ../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal.h
+ttl\main.o: ../Core/Inc/stm32f1xx_hal_conf.h
+ttl\main.o: ../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc.h
+ttl\main.o: ../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_def.h
+ttl\main.o: ../Drivers/CMSIS/Device/ST/STM32F1xx/Include/stm32f1xx.h
+ttl\main.o: ../Drivers/CMSIS/Device/ST/STM32F1xx/Include/stm32f103xb.h
+ttl\main.o: ../Drivers/CMSIS/Include/core_cm3.h
+ttl\main.o: C:\ARM KEIL\ARM\ARMCC\Bin\..\include\stdint.h
+ttl\main.o: ../Drivers/CMSIS/Include/cmsis_version.h
+ttl\main.o: ../Drivers/CMSIS/Include/cmsis_compiler.h
+ttl\main.o: ../Drivers/CMSIS/Include/cmsis_armcc.h
+ttl\main.o: ../Drivers/CMSIS/Device/ST/STM32F1xx/Include/system_stm32f1xx.h
+ttl\main.o: ../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal.h
+ttl\main.o: ../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy/stm32_hal_legacy.h
+ttl\main.o: C:\ARM KEIL\ARM\ARMCC\Bin\..\include\stddef.h
+ttl\main.o: ../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc_ex.h
+ttl\main.o: ../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_gpio.h
+ttl\main.o: ../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_gpio_ex.h
+ttl\main.o: ../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_exti.h
+ttl\main.o: ../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_dma.h
+ttl\main.o: ../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_dma_ex.h
+ttl\main.o: ../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_cortex.h
+ttl\main.o: ../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_flash.h
+ttl\main.o: ../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_flash_ex.h
+ttl\main.o: ../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_pwr.h
+ttl\main.o: ../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_uart.h
+ttl\main.o: ../Core/Inc/usart.h
+ttl\main.o: ../Core/Inc/gpio.h
+ttl\main.o: C:\ARM KEIL\ARM\ARMCC\Bin\..\include\stdio.h

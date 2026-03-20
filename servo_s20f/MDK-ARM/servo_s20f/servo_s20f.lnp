@@ -1,0 +1,25 @@
+--cpu Cortex-M3
+"servo_s20f\startup_stm32f103xb.o"
+"servo_s20f\main.o"
+"servo_s20f\gpio.o"
+"servo_s20f\tim.o"
+"servo_s20f\stm32f1xx_it.o"
+"servo_s20f\stm32f1xx_hal_msp.o"
+"servo_s20f\stm32f1xx_hal_gpio_ex.o"
+"servo_s20f\stm32f1xx_hal_tim.o"
+"servo_s20f\stm32f1xx_hal_tim_ex.o"
+"servo_s20f\stm32f1xx_hal.o"
+"servo_s20f\stm32f1xx_hal_rcc.o"
+"servo_s20f\stm32f1xx_hal_rcc_ex.o"
+"servo_s20f\stm32f1xx_hal_gpio.o"
+"servo_s20f\stm32f1xx_hal_dma.o"
+"servo_s20f\stm32f1xx_hal_cortex.o"
+"servo_s20f\stm32f1xx_hal_pwr.o"
+"servo_s20f\stm32f1xx_hal_flash.o"
+"servo_s20f\stm32f1xx_hal_flash_ex.o"
+"servo_s20f\stm32f1xx_hal_exti.o"
+"servo_s20f\system_stm32f1xx.o"
+--strict --scatter "servo_s20f\servo_s20f.sct"
+--summary_stderr --info summarysizes --map --load_addr_map_info --xref --callgraph --symbols
+--info sizes --info totals --info unused --info veneers
+--list "servo_s20f.map" -o servo_s20f\servo_s20f.axf

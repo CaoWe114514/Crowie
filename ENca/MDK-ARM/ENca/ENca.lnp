@@ -1,0 +1,27 @@
+--cpu Cortex-M3
+"enca\startup_stm32f103xb.o"
+"enca\main.o"
+"enca\gpio.o"
+"enca\tim.o"
+"enca\usart.o"
+"enca\stm32f1xx_it.o"
+"enca\stm32f1xx_hal_msp.o"
+"enca\stm32f1xx_hal_gpio_ex.o"
+"enca\stm32f1xx_hal_tim.o"
+"enca\stm32f1xx_hal_tim_ex.o"
+"enca\stm32f1xx_hal.o"
+"enca\stm32f1xx_hal_rcc.o"
+"enca\stm32f1xx_hal_rcc_ex.o"
+"enca\stm32f1xx_hal_gpio.o"
+"enca\stm32f1xx_hal_dma.o"
+"enca\stm32f1xx_hal_cortex.o"
+"enca\stm32f1xx_hal_pwr.o"
+"enca\stm32f1xx_hal_flash.o"
+"enca\stm32f1xx_hal_flash_ex.o"
+"enca\stm32f1xx_hal_exti.o"
+"enca\stm32f1xx_hal_uart.o"
+"enca\system_stm32f1xx.o"
+--library_type=microlib --strict --scatter "ENca\ENca.sct"
+--summary_stderr --info summarysizes --map --load_addr_map_info --xref --callgraph --symbols
+--info sizes --info totals --info unused --info veneers
+--list "ENca.map" -o ENca\ENca.axf

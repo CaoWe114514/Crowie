@@ -1,0 +1,26 @@
+--cpu=Cortex-M4.fp.sp
+"incv\startup_stm32f407xx.o"
+"incv\main.o"
+"incv\gpio.o"
+"incv\usart.o"
+"incv\stm32f4xx_it.o"
+"incv\stm32f4xx_hal_msp.o"
+"incv\stm32f4xx_hal_uart.o"
+"incv\stm32f4xx_hal_rcc.o"
+"incv\stm32f4xx_hal_rcc_ex.o"
+"incv\stm32f4xx_hal_flash.o"
+"incv\stm32f4xx_hal_flash_ex.o"
+"incv\stm32f4xx_hal_flash_ramfunc.o"
+"incv\stm32f4xx_hal_gpio.o"
+"incv\stm32f4xx_hal_dma_ex.o"
+"incv\stm32f4xx_hal_dma.o"
+"incv\stm32f4xx_hal_pwr.o"
+"incv\stm32f4xx_hal_pwr_ex.o"
+"incv\stm32f4xx_hal_cortex.o"
+"incv\stm32f4xx_hal.o"
+"incv\stm32f4xx_hal_exti.o"
+"incv\system_stm32f4xx.o"
+--library_type=microlib --strict --scatter "INCV\INCV.sct"
+--summary_stderr --info summarysizes --map --load_addr_map_info --xref --callgraph --symbols
+--info sizes --info totals --info unused --info veneers
+--list "INCV.map" -o INCV\INCV.axf

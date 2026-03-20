@@ -1,0 +1,27 @@
+--cpu Cortex-M3
+"work\startup_stm32f103xb.o"
+"work\main.o"
+"work\gpio.o"
+"work\tim.o"
+"work\usart.o"
+"work\stm32f1xx_it.o"
+"work\stm32f1xx_hal_msp.o"
+"work\stm32f1xx_hal_gpio_ex.o"
+"work\stm32f1xx_hal_tim.o"
+"work\stm32f1xx_hal_tim_ex.o"
+"work\stm32f1xx_hal.o"
+"work\stm32f1xx_hal_rcc.o"
+"work\stm32f1xx_hal_rcc_ex.o"
+"work\stm32f1xx_hal_gpio.o"
+"work\stm32f1xx_hal_dma.o"
+"work\stm32f1xx_hal_cortex.o"
+"work\stm32f1xx_hal_pwr.o"
+"work\stm32f1xx_hal_flash.o"
+"work\stm32f1xx_hal_flash_ex.o"
+"work\stm32f1xx_hal_exti.o"
+"work\stm32f1xx_hal_uart.o"
+"work\system_stm32f1xx.o"
+--strict --scatter "Work\Work.sct"
+--summary_stderr --info summarysizes --map --load_addr_map_info --xref --callgraph --symbols
+--info sizes --info totals --info unused --info veneers
+--list "Work.map" -o Work\Work.axf

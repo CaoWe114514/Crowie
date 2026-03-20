@@ -1,0 +1,46 @@
+freertoscar\cmsis_os2.o: ../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2/cmsis_os2.c
+freertoscar\cmsis_os2.o: C:\ARM KEIL\ARM\ARMCC\Bin\..\include\string.h
+freertoscar\cmsis_os2.o: ../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2/cmsis_os2.h
+freertoscar\cmsis_os2.o: C:\ARM KEIL\ARM\ARMCC\Bin\..\include\stdint.h
+freertoscar\cmsis_os2.o: C:\ARM KEIL\ARM\ARMCC\Bin\..\include\stddef.h
+freertoscar\cmsis_os2.o: ../Drivers/CMSIS/Include/cmsis_compiler.h
+freertoscar\cmsis_os2.o: ../Drivers/CMSIS/Include/cmsis_armcc.h
+freertoscar\cmsis_os2.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/FreeRTOS.h
+freertoscar\cmsis_os2.o: ../Core/Inc/FreeRTOSConfig.h
+freertoscar\cmsis_os2.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/projdefs.h
+freertoscar\cmsis_os2.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/portable.h
+freertoscar\cmsis_os2.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/deprecated_definitions.h
+freertoscar\cmsis_os2.o: ../Middlewares/Third_Party/FreeRTOS/Source/portable/RVDS/ARM_CM3/portmacro.h
+freertoscar\cmsis_os2.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/mpu_wrappers.h
+freertoscar\cmsis_os2.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/task.h
+freertoscar\cmsis_os2.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/list.h
+freertoscar\cmsis_os2.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/event_groups.h
+freertoscar\cmsis_os2.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/timers.h
+freertoscar\cmsis_os2.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/semphr.h
+freertoscar\cmsis_os2.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/queue.h
+freertoscar\cmsis_os2.o: ../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2/freertos_mpool.h
+freertoscar\cmsis_os2.o: ../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2/freertos_os2.h
+freertoscar\cmsis_os2.o: ../Drivers/CMSIS/Device/ST/STM32F1xx/Include/stm32f1xx.h
+freertoscar\cmsis_os2.o: ../Drivers/CMSIS/Device/ST/STM32F1xx/Include/stm32f103xb.h
+freertoscar\cmsis_os2.o: ../Drivers/CMSIS/Include/core_cm3.h
+freertoscar\cmsis_os2.o: ../Drivers/CMSIS/Include/cmsis_version.h
+freertoscar\cmsis_os2.o: ../Drivers/CMSIS/Device/ST/STM32F1xx/Include/system_stm32f1xx.h
+freertoscar\cmsis_os2.o: ../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal.h
+freertoscar\cmsis_os2.o: ../Core/Inc/stm32f1xx_hal_conf.h
+freertoscar\cmsis_os2.o: ../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc.h
+freertoscar\cmsis_os2.o: ../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_def.h
+freertoscar\cmsis_os2.o: ../Drivers/CMSIS/Device/ST/STM32F1xx/Include/stm32f1xx.h
+freertoscar\cmsis_os2.o: ../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy/stm32_hal_legacy.h
+freertoscar\cmsis_os2.o: ../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc_ex.h
+freertoscar\cmsis_os2.o: ../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_gpio.h
+freertoscar\cmsis_os2.o: ../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_gpio_ex.h
+freertoscar\cmsis_os2.o: ../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_exti.h
+freertoscar\cmsis_os2.o: ../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_dma.h
+freertoscar\cmsis_os2.o: ../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_dma_ex.h
+freertoscar\cmsis_os2.o: ../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_cortex.h
+freertoscar\cmsis_os2.o: ../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_flash.h
+freertoscar\cmsis_os2.o: ../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_flash_ex.h
+freertoscar\cmsis_os2.o: ../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_pwr.h
+freertoscar\cmsis_os2.o: ../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_tim.h
+freertoscar\cmsis_os2.o: ../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_tim_ex.h
+freertoscar\cmsis_os2.o: ../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_uart.h

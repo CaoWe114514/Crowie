@@ -1,0 +1,22 @@
+--cpu Cortex-M3
+"halsa\startup_stm32f103xb.o"
+"halsa\main.o"
+"halsa\gpio.o"
+"halsa\stm32f1xx_it.o"
+"halsa\stm32f1xx_hal_msp.o"
+"halsa\stm32f1xx_hal_gpio_ex.o"
+"halsa\stm32f1xx_hal.o"
+"halsa\stm32f1xx_hal_rcc.o"
+"halsa\stm32f1xx_hal_rcc_ex.o"
+"halsa\stm32f1xx_hal_gpio.o"
+"halsa\stm32f1xx_hal_dma.o"
+"halsa\stm32f1xx_hal_cortex.o"
+"halsa\stm32f1xx_hal_pwr.o"
+"halsa\stm32f1xx_hal_flash.o"
+"halsa\stm32f1xx_hal_flash_ex.o"
+"halsa\stm32f1xx_hal_exti.o"
+"halsa\system_stm32f1xx.o"
+--strict --scatter "HALSA\HALSA.sct"
+--summary_stderr --info summarysizes --map --load_addr_map_info --xref --callgraph --symbols
+--info sizes --info totals --info unused --info veneers
+--list "HALSA.map" -o HALSA\HALSA.axf

@@ -1,0 +1,22 @@
+--cpu Cortex-M3
+"12121\startup_stm32f103xb.o"
+"12121\main.o"
+"12121\gpio.o"
+"12121\stm32f1xx_it.o"
+"12121\stm32f1xx_hal_msp.o"
+"12121\stm32f1xx_hal_gpio_ex.o"
+"12121\stm32f1xx_hal.o"
+"12121\stm32f1xx_hal_rcc.o"
+"12121\stm32f1xx_hal_rcc_ex.o"
+"12121\stm32f1xx_hal_gpio.o"
+"12121\stm32f1xx_hal_dma.o"
+"12121\stm32f1xx_hal_cortex.o"
+"12121\stm32f1xx_hal_pwr.o"
+"12121\stm32f1xx_hal_flash.o"
+"12121\stm32f1xx_hal_flash_ex.o"
+"12121\stm32f1xx_hal_exti.o"
+"12121\system_stm32f1xx.o"
+--strict --scatter "12121\12121.sct"
+--summary_stderr --info summarysizes --map --load_addr_map_info --xref --callgraph --symbols
+--info sizes --info totals --info unused --info veneers
+--list "12121.map" -o 12121\12121.axf

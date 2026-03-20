@@ -1,0 +1,31 @@
+serwoincv\gpio.o: ../Core/Src/gpio.c
+serwoincv\gpio.o: ../Core/Inc/gpio.h
+serwoincv\gpio.o: ../Core/Inc/main.h
+serwoincv\gpio.o: ../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal.h
+serwoincv\gpio.o: ../Core/Inc/stm32f1xx_hal_conf.h
+serwoincv\gpio.o: ../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc.h
+serwoincv\gpio.o: ../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_def.h
+serwoincv\gpio.o: ../Drivers/CMSIS/Device/ST/STM32F1xx/Include/stm32f1xx.h
+serwoincv\gpio.o: ../Drivers/CMSIS/Device/ST/STM32F1xx/Include/stm32f103xb.h
+serwoincv\gpio.o: ../Drivers/CMSIS/Include/core_cm3.h
+serwoincv\gpio.o: C:\ARM KEIL\ARM\ARMCC\Bin\..\include\stdint.h
+serwoincv\gpio.o: ../Drivers/CMSIS/Include/cmsis_version.h
+serwoincv\gpio.o: ../Drivers/CMSIS/Include/cmsis_compiler.h
+serwoincv\gpio.o: ../Drivers/CMSIS/Include/cmsis_armcc.h
+serwoincv\gpio.o: ../Drivers/CMSIS/Device/ST/STM32F1xx/Include/system_stm32f1xx.h
+serwoincv\gpio.o: ../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal.h
+serwoincv\gpio.o: ../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy/stm32_hal_legacy.h
+serwoincv\gpio.o: C:\ARM KEIL\ARM\ARMCC\Bin\..\include\stddef.h
+serwoincv\gpio.o: ../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc_ex.h
+serwoincv\gpio.o: ../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_gpio.h
+serwoincv\gpio.o: ../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_gpio_ex.h
+serwoincv\gpio.o: ../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_exti.h
+serwoincv\gpio.o: ../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_dma.h
+serwoincv\gpio.o: ../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_dma_ex.h
+serwoincv\gpio.o: ../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_cortex.h
+serwoincv\gpio.o: ../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_flash.h
+serwoincv\gpio.o: ../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_flash_ex.h
+serwoincv\gpio.o: ../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_pwr.h
+serwoincv\gpio.o: ../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_tim.h
+serwoincv\gpio.o: ../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_tim_ex.h
+serwoincv\gpio.o: ../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_uart.h

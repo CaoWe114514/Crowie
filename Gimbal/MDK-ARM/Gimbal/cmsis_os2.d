@@ -1,0 +1,46 @@
+gimbal\cmsis_os2.o: ../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2/cmsis_os2.c
+gimbal\cmsis_os2.o: C:\ARM KEIL\ARM\ARMCC\Bin\..\include\string.h
+gimbal\cmsis_os2.o: ../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2/cmsis_os2.h
+gimbal\cmsis_os2.o: C:\ARM KEIL\ARM\ARMCC\Bin\..\include\stdint.h
+gimbal\cmsis_os2.o: C:\ARM KEIL\ARM\ARMCC\Bin\..\include\stddef.h
+gimbal\cmsis_os2.o: ../Drivers/CMSIS/Include/cmsis_compiler.h
+gimbal\cmsis_os2.o: ../Drivers/CMSIS/Include/cmsis_armcc.h
+gimbal\cmsis_os2.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/FreeRTOS.h
+gimbal\cmsis_os2.o: ../Core/Inc/FreeRTOSConfig.h
+gimbal\cmsis_os2.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/projdefs.h
+gimbal\cmsis_os2.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/portable.h
+gimbal\cmsis_os2.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/deprecated_definitions.h
+gimbal\cmsis_os2.o: ../Middlewares/Third_Party/FreeRTOS/Source/portable/RVDS/ARM_CM3/portmacro.h
+gimbal\cmsis_os2.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/mpu_wrappers.h
+gimbal\cmsis_os2.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/task.h
+gimbal\cmsis_os2.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/list.h
+gimbal\cmsis_os2.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/event_groups.h
+gimbal\cmsis_os2.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/timers.h
+gimbal\cmsis_os2.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/semphr.h
+gimbal\cmsis_os2.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/queue.h
+gimbal\cmsis_os2.o: ../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2/freertos_mpool.h
+gimbal\cmsis_os2.o: ../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2/freertos_os2.h
+gimbal\cmsis_os2.o: ../Drivers/CMSIS/Device/ST/STM32F1xx/Include/stm32f1xx.h
+gimbal\cmsis_os2.o: ../Drivers/CMSIS/Device/ST/STM32F1xx/Include/stm32f103xb.h
+gimbal\cmsis_os2.o: ../Drivers/CMSIS/Include/core_cm3.h
+gimbal\cmsis_os2.o: ../Drivers/CMSIS/Include/cmsis_version.h
+gimbal\cmsis_os2.o: ../Drivers/CMSIS/Device/ST/STM32F1xx/Include/system_stm32f1xx.h
+gimbal\cmsis_os2.o: ../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal.h
+gimbal\cmsis_os2.o: ../Core/Inc/stm32f1xx_hal_conf.h
+gimbal\cmsis_os2.o: ../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc.h
+gimbal\cmsis_os2.o: ../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_def.h
+gimbal\cmsis_os2.o: ../Drivers/CMSIS/Device/ST/STM32F1xx/Include/stm32f1xx.h
+gimbal\cmsis_os2.o: ../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy/stm32_hal_legacy.h
+gimbal\cmsis_os2.o: ../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc_ex.h
+gimbal\cmsis_os2.o: ../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_gpio.h
+gimbal\cmsis_os2.o: ../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_gpio_ex.h
+gimbal\cmsis_os2.o: ../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_exti.h
+gimbal\cmsis_os2.o: ../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_dma.h
+gimbal\cmsis_os2.o: ../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_dma_ex.h
+gimbal\cmsis_os2.o: ../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_cortex.h
+gimbal\cmsis_os2.o: ../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_flash.h
+gimbal\cmsis_os2.o: ../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_flash_ex.h
+gimbal\cmsis_os2.o: ../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_pwr.h
+gimbal\cmsis_os2.o: ../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_tim.h
+gimbal\cmsis_os2.o: ../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_tim_ex.h
+gimbal\cmsis_os2.o: ../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_uart.h

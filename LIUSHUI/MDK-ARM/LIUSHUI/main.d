@@ -1,0 +1,28 @@
+liushui\main.o: ../Core/Src/main.c
+liushui\main.o: ../Core/Inc/main.h
+liushui\main.o: ../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal.h
+liushui\main.o: ../Core/Inc/stm32f1xx_hal_conf.h
+liushui\main.o: ../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc.h
+liushui\main.o: ../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_def.h
+liushui\main.o: ../Drivers/CMSIS/Device/ST/STM32F1xx/Include/stm32f1xx.h
+liushui\main.o: ../Drivers/CMSIS/Device/ST/STM32F1xx/Include/stm32f103xb.h
+liushui\main.o: ../Drivers/CMSIS/Include/core_cm3.h
+liushui\main.o: C:\ARM KEIL\ARM\ARMCC\Bin\..\include\stdint.h
+liushui\main.o: ../Drivers/CMSIS/Include/cmsis_version.h
+liushui\main.o: ../Drivers/CMSIS/Include/cmsis_compiler.h
+liushui\main.o: ../Drivers/CMSIS/Include/cmsis_armcc.h
+liushui\main.o: ../Drivers/CMSIS/Device/ST/STM32F1xx/Include/system_stm32f1xx.h
+liushui\main.o: ../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal.h
+liushui\main.o: ../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy/stm32_hal_legacy.h
+liushui\main.o: C:\ARM KEIL\ARM\ARMCC\Bin\..\include\stddef.h
+liushui\main.o: ../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc_ex.h
+liushui\main.o: ../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_gpio.h
+liushui\main.o: ../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_gpio_ex.h
+liushui\main.o: ../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_exti.h
+liushui\main.o: ../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_dma.h
+liushui\main.o: ../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_dma_ex.h
+liushui\main.o: ../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_cortex.h
+liushui\main.o: ../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_flash.h
+liushui\main.o: ../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_flash_ex.h
+liushui\main.o: ../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_pwr.h
+liushui\main.o: ../Core/Inc/gpio.h

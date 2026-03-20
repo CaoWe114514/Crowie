@@ -1,0 +1,27 @@
+--cpu Cortex-M3
+"re_all\startup_stm32f103xb.o"
+"re_all\main.o"
+"re_all\gpio.o"
+"re_all\tim.o"
+"re_all\usart.o"
+"re_all\stm32f1xx_it.o"
+"re_all\stm32f1xx_hal_msp.o"
+"re_all\stm32f1xx_hal_gpio_ex.o"
+"re_all\stm32f1xx_hal_tim.o"
+"re_all\stm32f1xx_hal_tim_ex.o"
+"re_all\stm32f1xx_hal.o"
+"re_all\stm32f1xx_hal_rcc.o"
+"re_all\stm32f1xx_hal_rcc_ex.o"
+"re_all\stm32f1xx_hal_gpio.o"
+"re_all\stm32f1xx_hal_dma.o"
+"re_all\stm32f1xx_hal_cortex.o"
+"re_all\stm32f1xx_hal_pwr.o"
+"re_all\stm32f1xx_hal_flash.o"
+"re_all\stm32f1xx_hal_flash_ex.o"
+"re_all\stm32f1xx_hal_exti.o"
+"re_all\stm32f1xx_hal_uart.o"
+"re_all\system_stm32f1xx.o"
+--strict --scatter "Re_all\Re_all.sct"
+--summary_stderr --info summarysizes --map --load_addr_map_info --xref --callgraph --symbols
+--info sizes --info totals --info unused --info veneers
+--list "Re_all.map" -o Re_all\Re_all.axf

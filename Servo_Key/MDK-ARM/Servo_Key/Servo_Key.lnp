@@ -1,0 +1,28 @@
+--cpu Cortex-M3
+"servo_key\startup_stm32f103xb.o"
+"servo_key\main.o"
+"servo_key\gpio.o"
+"servo_key\dma.o"
+"servo_key\tim.o"
+"servo_key\usart.o"
+"servo_key\stm32f1xx_it.o"
+"servo_key\stm32f1xx_hal_msp.o"
+"servo_key\stm32f1xx_hal_gpio_ex.o"
+"servo_key\stm32f1xx_hal_tim.o"
+"servo_key\stm32f1xx_hal_tim_ex.o"
+"servo_key\stm32f1xx_hal.o"
+"servo_key\stm32f1xx_hal_rcc.o"
+"servo_key\stm32f1xx_hal_rcc_ex.o"
+"servo_key\stm32f1xx_hal_gpio.o"
+"servo_key\stm32f1xx_hal_dma.o"
+"servo_key\stm32f1xx_hal_cortex.o"
+"servo_key\stm32f1xx_hal_pwr.o"
+"servo_key\stm32f1xx_hal_flash.o"
+"servo_key\stm32f1xx_hal_flash_ex.o"
+"servo_key\stm32f1xx_hal_exti.o"
+"servo_key\stm32f1xx_hal_uart.o"
+"servo_key\system_stm32f1xx.o"
+--strict --scatter "Servo_Key\Servo_Key.sct"
+--summary_stderr --info summarysizes --map --load_addr_map_info --xref --callgraph --symbols
+--info sizes --info totals --info unused --info veneers
+--list "Servo_Key.map" -o Servo_Key\Servo_Key.axf

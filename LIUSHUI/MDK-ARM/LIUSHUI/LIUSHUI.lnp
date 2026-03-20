@@ -1,0 +1,22 @@
+--cpu Cortex-M3
+"liushui\startup_stm32f103xb.o"
+"liushui\main.o"
+"liushui\gpio.o"
+"liushui\stm32f1xx_it.o"
+"liushui\stm32f1xx_hal_msp.o"
+"liushui\stm32f1xx_hal_gpio_ex.o"
+"liushui\stm32f1xx_hal.o"
+"liushui\stm32f1xx_hal_rcc.o"
+"liushui\stm32f1xx_hal_rcc_ex.o"
+"liushui\stm32f1xx_hal_gpio.o"
+"liushui\stm32f1xx_hal_dma.o"
+"liushui\stm32f1xx_hal_cortex.o"
+"liushui\stm32f1xx_hal_pwr.o"
+"liushui\stm32f1xx_hal_flash.o"
+"liushui\stm32f1xx_hal_flash_ex.o"
+"liushui\stm32f1xx_hal_exti.o"
+"liushui\system_stm32f1xx.o"
+--strict --scatter "LIUSHUI\LIUSHUI.sct"
+--summary_stderr --info summarysizes --map --load_addr_map_info --xref --callgraph --symbols
+--info sizes --info totals --info unused --info veneers
+--list "LIUSHUI.map" -o LIUSHUI\LIUSHUI.axf

@@ -1,0 +1,31 @@
+freertoscar\gpio.o: ../Core/Src/gpio.c
+freertoscar\gpio.o: ../Core/Inc/gpio.h
+freertoscar\gpio.o: ../Core/Inc/main.h
+freertoscar\gpio.o: ../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal.h
+freertoscar\gpio.o: ../Core/Inc/stm32f1xx_hal_conf.h
+freertoscar\gpio.o: ../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc.h
+freertoscar\gpio.o: ../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_def.h
+freertoscar\gpio.o: ../Drivers/CMSIS/Device/ST/STM32F1xx/Include/stm32f1xx.h
+freertoscar\gpio.o: ../Drivers/CMSIS/Device/ST/STM32F1xx/Include/stm32f103xb.h
+freertoscar\gpio.o: ../Drivers/CMSIS/Include/core_cm3.h
+freertoscar\gpio.o: C:\ARM KEIL\ARM\ARMCC\Bin\..\include\stdint.h
+freertoscar\gpio.o: ../Drivers/CMSIS/Include/cmsis_version.h
+freertoscar\gpio.o: ../Drivers/CMSIS/Include/cmsis_compiler.h
+freertoscar\gpio.o: ../Drivers/CMSIS/Include/cmsis_armcc.h
+freertoscar\gpio.o: ../Drivers/CMSIS/Device/ST/STM32F1xx/Include/system_stm32f1xx.h
+freertoscar\gpio.o: ../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal.h
+freertoscar\gpio.o: ../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy/stm32_hal_legacy.h
+freertoscar\gpio.o: C:\ARM KEIL\ARM\ARMCC\Bin\..\include\stddef.h
+freertoscar\gpio.o: ../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc_ex.h
+freertoscar\gpio.o: ../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_gpio.h
+freertoscar\gpio.o: ../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_gpio_ex.h
+freertoscar\gpio.o: ../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_exti.h
+freertoscar\gpio.o: ../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_dma.h
+freertoscar\gpio.o: ../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_dma_ex.h
+freertoscar\gpio.o: ../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_cortex.h
+freertoscar\gpio.o: ../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_flash.h
+freertoscar\gpio.o: ../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_flash_ex.h
+freertoscar\gpio.o: ../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_pwr.h
+freertoscar\gpio.o: ../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_tim.h
+freertoscar\gpio.o: ../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_tim_ex.h
+freertoscar\gpio.o: ../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_uart.h

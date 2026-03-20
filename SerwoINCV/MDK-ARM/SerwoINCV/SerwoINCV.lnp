@@ -1,0 +1,28 @@
+--cpu Cortex-M3
+"serwoincv\startup_stm32f103xb.o"
+"serwoincv\main.o"
+"serwoincv\gpio.o"
+"serwoincv\dma.o"
+"serwoincv\tim.o"
+"serwoincv\usart.o"
+"serwoincv\stm32f1xx_it.o"
+"serwoincv\stm32f1xx_hal_msp.o"
+"serwoincv\stm32f1xx_hal_gpio_ex.o"
+"serwoincv\stm32f1xx_hal_tim.o"
+"serwoincv\stm32f1xx_hal_tim_ex.o"
+"serwoincv\stm32f1xx_hal.o"
+"serwoincv\stm32f1xx_hal_rcc.o"
+"serwoincv\stm32f1xx_hal_rcc_ex.o"
+"serwoincv\stm32f1xx_hal_gpio.o"
+"serwoincv\stm32f1xx_hal_dma.o"
+"serwoincv\stm32f1xx_hal_cortex.o"
+"serwoincv\stm32f1xx_hal_pwr.o"
+"serwoincv\stm32f1xx_hal_flash.o"
+"serwoincv\stm32f1xx_hal_flash_ex.o"
+"serwoincv\stm32f1xx_hal_exti.o"
+"serwoincv\stm32f1xx_hal_uart.o"
+"serwoincv\system_stm32f1xx.o"
+--strict --scatter "SerwoINCV\SerwoINCV.sct"
+--summary_stderr --info summarysizes --map --load_addr_map_info --xref --callgraph --symbols
+--info sizes --info totals --info unused --info veneers
+--list "SerwoINCV.map" -o SerwoINCV\SerwoINCV.axf

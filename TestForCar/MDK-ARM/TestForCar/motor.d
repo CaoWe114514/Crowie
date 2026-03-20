@@ -1,0 +1,32 @@
+testforcar\motor.o: ..\Core\Src\motor.c
+testforcar\motor.o: ../Core/Inc/motor.h
+testforcar\motor.o: ../Core/Inc/gpio.h
+testforcar\motor.o: ../Core/Inc/main.h
+testforcar\motor.o: ../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal.h
+testforcar\motor.o: ../Core/Inc/stm32f1xx_hal_conf.h
+testforcar\motor.o: ../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc.h
+testforcar\motor.o: ../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_def.h
+testforcar\motor.o: ../Drivers/CMSIS/Device/ST/STM32F1xx/Include/stm32f1xx.h
+testforcar\motor.o: ../Drivers/CMSIS/Device/ST/STM32F1xx/Include/stm32f103xb.h
+testforcar\motor.o: ../Drivers/CMSIS/Include/core_cm3.h
+testforcar\motor.o: C:\ARM KEIL\ARM\ARMCC\Bin\..\include\stdint.h
+testforcar\motor.o: ../Drivers/CMSIS/Include/cmsis_version.h
+testforcar\motor.o: ../Drivers/CMSIS/Include/cmsis_compiler.h
+testforcar\motor.o: ../Drivers/CMSIS/Include/cmsis_armcc.h
+testforcar\motor.o: ../Drivers/CMSIS/Device/ST/STM32F1xx/Include/system_stm32f1xx.h
+testforcar\motor.o: ../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal.h
+testforcar\motor.o: ../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy/stm32_hal_legacy.h
+testforcar\motor.o: C:\ARM KEIL\ARM\ARMCC\Bin\..\include\stddef.h
+testforcar\motor.o: ../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc_ex.h
+testforcar\motor.o: ../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_gpio.h
+testforcar\motor.o: ../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_gpio_ex.h
+testforcar\motor.o: ../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_exti.h
+testforcar\motor.o: ../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_dma.h
+testforcar\motor.o: ../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_dma_ex.h
+testforcar\motor.o: ../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_cortex.h
+testforcar\motor.o: ../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_flash.h
+testforcar\motor.o: ../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_flash_ex.h
+testforcar\motor.o: ../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_pwr.h
+testforcar\motor.o: ../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_tim.h
+testforcar\motor.o: ../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_tim_ex.h
+testforcar\motor.o: ../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_uart.h

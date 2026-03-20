@@ -1,0 +1,24 @@
+--cpu Cortex-M3
+"gary\startup_stm32f103xb.o"
+"gary\main.o"
+"gary\gpio.o"
+"gary\usart.o"
+"gary\stm32f1xx_it.o"
+"gary\stm32f1xx_hal_msp.o"
+"gary\stm32f1xx_hal_gpio_ex.o"
+"gary\stm32f1xx_hal_uart.o"
+"gary\stm32f1xx_hal.o"
+"gary\stm32f1xx_hal_rcc.o"
+"gary\stm32f1xx_hal_rcc_ex.o"
+"gary\stm32f1xx_hal_gpio.o"
+"gary\stm32f1xx_hal_dma.o"
+"gary\stm32f1xx_hal_cortex.o"
+"gary\stm32f1xx_hal_pwr.o"
+"gary\stm32f1xx_hal_flash.o"
+"gary\stm32f1xx_hal_flash_ex.o"
+"gary\stm32f1xx_hal_exti.o"
+"gary\system_stm32f1xx.o"
+--library_type=microlib --strict --scatter "Gary\Gary.sct"
+--summary_stderr --info summarysizes --map --load_addr_map_info --xref --callgraph --symbols
+--info sizes --info totals --info unused --info veneers
+--list "Gary.map" -o Gary\Gary.axf

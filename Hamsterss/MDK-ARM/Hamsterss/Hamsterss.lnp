@@ -1,0 +1,28 @@
+--cpu Cortex-M3
+"hamsterss\startup_stm32f103xb.o"
+"hamsterss\colour.o"
+"hamsterss\main.o"
+"hamsterss\gpio.o"
+"hamsterss\tim.o"
+"hamsterss\usart.o"
+"hamsterss\stm32f1xx_it.o"
+"hamsterss\stm32f1xx_hal_msp.o"
+"hamsterss\stm32f1xx_hal_gpio_ex.o"
+"hamsterss\stm32f1xx_hal_tim.o"
+"hamsterss\stm32f1xx_hal_tim_ex.o"
+"hamsterss\stm32f1xx_hal.o"
+"hamsterss\stm32f1xx_hal_rcc.o"
+"hamsterss\stm32f1xx_hal_rcc_ex.o"
+"hamsterss\stm32f1xx_hal_gpio.o"
+"hamsterss\stm32f1xx_hal_dma.o"
+"hamsterss\stm32f1xx_hal_cortex.o"
+"hamsterss\stm32f1xx_hal_pwr.o"
+"hamsterss\stm32f1xx_hal_flash.o"
+"hamsterss\stm32f1xx_hal_flash_ex.o"
+"hamsterss\stm32f1xx_hal_exti.o"
+"hamsterss\stm32f1xx_hal_uart.o"
+"hamsterss\system_stm32f1xx.o"
+--library_type=microlib --strict --scatter "Hamsterss\Hamsterss.sct"
+--summary_stderr --info summarysizes --map --load_addr_map_info --xref --callgraph --symbols
+--info sizes --info totals --info unused --info veneers
+--list "Hamsterss.map" -o Hamsterss\Hamsterss.axf

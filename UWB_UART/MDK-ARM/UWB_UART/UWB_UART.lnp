@@ -1,0 +1,26 @@
+--cpu=Cortex-M4.fp.sp
+"uwb_uart\startup_stm32f407xx.o"
+"uwb_uart\main.o"
+"uwb_uart\gpio.o"
+"uwb_uart\usart.o"
+"uwb_uart\stm32f4xx_it.o"
+"uwb_uart\stm32f4xx_hal_msp.o"
+"uwb_uart\stm32f4xx_hal_uart.o"
+"uwb_uart\stm32f4xx_hal_rcc.o"
+"uwb_uart\stm32f4xx_hal_rcc_ex.o"
+"uwb_uart\stm32f4xx_hal_flash.o"
+"uwb_uart\stm32f4xx_hal_flash_ex.o"
+"uwb_uart\stm32f4xx_hal_flash_ramfunc.o"
+"uwb_uart\stm32f4xx_hal_gpio.o"
+"uwb_uart\stm32f4xx_hal_dma_ex.o"
+"uwb_uart\stm32f4xx_hal_dma.o"
+"uwb_uart\stm32f4xx_hal_pwr.o"
+"uwb_uart\stm32f4xx_hal_pwr_ex.o"
+"uwb_uart\stm32f4xx_hal_cortex.o"
+"uwb_uart\stm32f4xx_hal.o"
+"uwb_uart\stm32f4xx_hal_exti.o"
+"uwb_uart\system_stm32f4xx.o"
+--library_type=microlib --strict --scatter "UWB_UART\UWB_UART.sct"
+--summary_stderr --info summarysizes --map --load_addr_map_info --xref --callgraph --symbols
+--info sizes --info totals --info unused --info veneers
+--list "UWB_UART.map" -o UWB_UART\UWB_UART.axf

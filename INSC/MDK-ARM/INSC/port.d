@@ -1,0 +1,12 @@
+insc\port.o: ../Middlewares/Third_Party/FreeRTOS/Source/portable/RVDS/ARM_CM3/port.c
+insc\port.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/FreeRTOS.h
+insc\port.o: C:\ARM KEIL\ARM\ARMCC\Bin\..\include\stddef.h
+insc\port.o: C:\ARM KEIL\ARM\ARMCC\Bin\..\include\stdint.h
+insc\port.o: ../Core/Inc/FreeRTOSConfig.h
+insc\port.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/projdefs.h
+insc\port.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/portable.h
+insc\port.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/deprecated_definitions.h
+insc\port.o: ../Middlewares/Third_Party/FreeRTOS/Source/portable/RVDS/ARM_CM3/portmacro.h
+insc\port.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/mpu_wrappers.h
+insc\port.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/task.h
+insc\port.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/list.h

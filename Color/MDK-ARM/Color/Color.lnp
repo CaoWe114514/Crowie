@@ -1,0 +1,24 @@
+--cpu Cortex-M3
+"color\startup_stm32f103xb.o"
+"color\main.o"
+"color\gpio.o"
+"color\usart.o"
+"color\stm32f1xx_it.o"
+"color\stm32f1xx_hal_msp.o"
+"color\stm32f1xx_hal_gpio_ex.o"
+"color\stm32f1xx_hal_uart.o"
+"color\stm32f1xx_hal.o"
+"color\stm32f1xx_hal_rcc.o"
+"color\stm32f1xx_hal_rcc_ex.o"
+"color\stm32f1xx_hal_gpio.o"
+"color\stm32f1xx_hal_dma.o"
+"color\stm32f1xx_hal_cortex.o"
+"color\stm32f1xx_hal_pwr.o"
+"color\stm32f1xx_hal_flash.o"
+"color\stm32f1xx_hal_flash_ex.o"
+"color\stm32f1xx_hal_exti.o"
+"color\system_stm32f1xx.o"
+--strict --scatter "Color\Color.sct"
+--summary_stderr --info summarysizes --map --load_addr_map_info --xref --callgraph --symbols
+--info sizes --info totals --info unused --info veneers
+--list "Color.map" -o Color\Color.axf

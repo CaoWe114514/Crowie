@@ -1,0 +1,27 @@
+--cpu Cortex-M3
+"timing_2\startup_stm32f103xb.o"
+"timing_2\main.o"
+"timing_2\gpio.o"
+"timing_2\tim.o"
+"timing_2\usart.o"
+"timing_2\stm32f1xx_it.o"
+"timing_2\stm32f1xx_hal_msp.o"
+"timing_2\stm32f1xx_hal_gpio_ex.o"
+"timing_2\stm32f1xx_hal_tim.o"
+"timing_2\stm32f1xx_hal_tim_ex.o"
+"timing_2\stm32f1xx_hal.o"
+"timing_2\stm32f1xx_hal_rcc.o"
+"timing_2\stm32f1xx_hal_rcc_ex.o"
+"timing_2\stm32f1xx_hal_gpio.o"
+"timing_2\stm32f1xx_hal_dma.o"
+"timing_2\stm32f1xx_hal_cortex.o"
+"timing_2\stm32f1xx_hal_pwr.o"
+"timing_2\stm32f1xx_hal_flash.o"
+"timing_2\stm32f1xx_hal_flash_ex.o"
+"timing_2\stm32f1xx_hal_exti.o"
+"timing_2\stm32f1xx_hal_uart.o"
+"timing_2\system_stm32f1xx.o"
+--strict --scatter "Timing_2\Timing_2.sct"
+--summary_stderr --info summarysizes --map --load_addr_map_info --xref --callgraph --symbols
+--info sizes --info totals --info unused --info veneers
+--list "Timing_2.map" -o Timing_2\Timing_2.axf
